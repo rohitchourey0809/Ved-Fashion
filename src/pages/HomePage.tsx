@@ -69,18 +69,18 @@ export const HomePage: React.FC = () => {
           <div className="lg:col-span-7 space-y-6">
             <div className="inline-flex items-center gap-2 rounded-full border border-[#D4AF37]/40 bg-[#1B1710] px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.24em] text-[#F6E299]">
               <Sparkles className="h-3.5 w-3.5 text-[#D4AF37]" />
-              Heritage Indian Couture • Est. 2026
+              Itarsi’s Own Men’s Wear • 13th Line Corner Shop
             </div>
 
             <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.12] text-[#FAF8F5]">
-              Timeless Royalty,{' '}
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#F6E299] via-[#D4AF37] to-[#B08729]">
-                Woven in Gold
+              Apna Style,{' '}
+              <span className="text-[#F6E299]">
+                Har Roz Naya Look
               </span>
             </h1>
 
             <p className="max-w-xl text-base sm:text-lg leading-relaxed text-[#C8BEA9]">
-              Welcome to <strong className="text-[#F6E299]">VED FASHION</strong> — your neighborhood men&apos;s fashion shop for stylish slim-fit jeans, crisp casual &amp; formal shirts, and comfortable everyday t-shirts.
+              <strong className="text-[#F6E299]">VED FASHION</strong> mein aapka swagat hai — aapki apni men&apos;s fashion shop jahan milein stylish slim-fit jeans, smart casual &amp; formal shirts, aur comfortable t-shirts, bilkul sahi daam par.
             </p>
 
             <div className="flex flex-wrap gap-3.5 pt-2">
