@@ -1,0 +1,529 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #0F172A;
+    color: #F1F5F9;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  .font-serif {
+    font-family: Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+  }
+}
+
+/* ==========================================
+   PORTFOLIO DARK THEME (MIDNIGHT SLATE & SOFT CYAN - DEFAULT)
+   ========================================== */
+[data-theme="portfolio"] body,
+[data-theme="portfolio"] .bg-\[\#0B0B0C\],
+[data-theme="portfolio"] .bg-\[\#0B0B0C\]\/95 {
+  background-color: #0F172A !important;
+  color: #F1F5F9;
+}
+
+[data-theme="portfolio"] .bg-\[\#141416\],
+[data-theme="portfolio"] .bg-\[\#111113\],
+[data-theme="portfolio"] .bg-\[\#12110F\],
+[data-theme="portfolio"] .bg-\[\#151412\],
+[data-theme="portfolio"] .bg-\[\#161618\],
+[data-theme="portfolio"] .bg-\[\#18181B\],
+[data-theme="portfolio"] .bg-\[\#121214\] {
+  background-color: #1E293B !important;
+}
+
+[data-theme="portfolio"] .bg-\[\#0E0E10\],
+[data-theme="portfolio"] .bg-\[\#0E0D0B\],
+[data-theme="portfolio"] .bg-\[\#101012\] {
+  background-color: #0B1120 !important;
+}
+
+[data-theme="portfolio"] .bg-\[\#1B1710\],
+[data-theme="portfolio"] .bg-\[\#1E1A12\],
+[data-theme="portfolio"] .bg-\[\#1C1810\] {
+  background-color: #162338 !important;
+}
+
+[data-theme="portfolio"] .bg-gradient-to-br,
+[data-theme="portfolio"] .bg-gradient-to-r {
+  --tw-gradient-from: #0F172A;
+  --tw-gradient-via: #131F38;
+  --tw-gradient-to: #0B1120;
+}
+
+[data-theme="portfolio"] .bg-gradient-to-r.from-\[\#D4AF37\],
+[data-theme="portfolio"] .bg-gradient-to-r.from-\[\#25D366\] {
+  --tw-gradient-from: initial;
+  --tw-gradient-via: initial;
+  --tw-gradient-to: initial;
+}
+
+[data-theme="portfolio"] .text-\[\#FAF8F5\],
+[data-theme="portfolio"] .text-\[\#EAE3D5\] {
+  color: #F1F5F9 !important;
+}
+
+[data-theme="portfolio"] .text-\[\#C8BEA9\],
+[data-theme="portfolio"] .text-\[\#B9B0A0\] {
+  color: #94A3B8 !important;
+}
+
+[data-theme="portfolio"] .text-\[\#8C8374\] {
+  color: #64748B !important;
+}
+
+[data-theme="portfolio"] .text-\[\#F6E299\],
+[data-theme="portfolio"] .text-\[\#D4AF37\],
+[data-theme="portfolio"] .text-\[\#C9A45C\] {
+  color: #22D3EE !important;
+}
+
+[data-theme="portfolio"] .bg-\[\#D4AF37\],
+[data-theme="portfolio"] .from-\[\#D4AF37\] {
+  background-color: #06B6D4 !important;
+  --tw-gradient-from: #22D3EE !important;
+  --tw-gradient-to: #0891B2 !important;
+}
+
+[data-theme="portfolio"] .bg-\[\#D4AF37\].text-\[\#0B0B0C\],
+[data-theme="portfolio"] .from-\[\#D4AF37\].text-\[\#0B0B0C\] {
+  color: #082F49 !important;
+}
+
+[data-theme="portfolio"] .border-\[\#D4AF37\]\/20,
+[data-theme="portfolio"] .border-\[\#D4AF37\]\/25,
+[data-theme="portfolio"] .border-\[\#D4AF37\]\/30,
+[data-theme="portfolio"] .border-\[\#D4AF37\]\/35,
+[data-theme="portfolio"] .border-\[\#D4AF37\]\/40,
+[data-theme="portfolio"] .border-\[\#D4AF37\]\/45,
+[data-theme="portfolio"] .border-\[\#D4AF37\]\/50 {
+  border-color: rgba(34, 211, 238, 0.28) !important;
+}
+
+[data-theme="portfolio"] .border-white\/10,
+[data-theme="portfolio"] .border-white\/15,
+[data-theme="portfolio"] .border-white\/20 {
+  border-color: rgba(148, 163, 184, 0.16) !important;
+}
+
+[data-theme="portfolio"] .hover\:bg-\[\#D4AF37\]:hover,
+[data-theme="portfolio"] .hover\:bg-\[\#D4AF37\]\/15:hover {
+  background-color: rgba(34, 211, 238, 0.18) !important;
+  color: #67E8F9 !important;
+}
+
+[data-theme="portfolio"] .hover\:text-\[\#D4AF37\]:hover,
+[data-theme="portfolio"] .hover\:text-\[\#F6E299\]:hover,
+[data-theme="portfolio"] .group:hover .group-hover\:text-\[\#D4AF37\] {
+  color: #67E8F9 !important;
+}
+
+[data-theme="portfolio"] .hover\:border-\[\#D4AF37\]:hover,
+[data-theme="portfolio"] .hover\:border-\[\#D4AF37\]\/60:hover,
+[data-theme="portfolio"] .hover\:border-\[\#D4AF37\]\/50:hover,
+[data-theme="portfolio"] .hover\:border-\[\#D4AF37\]\/40:hover {
+  border-color: #22D3EE !important;
+}
+
+/* ==========================================
+   0. ROYAL NAVY, PLATINUM & CHAMPAGNE GOLD (DEFAULT)
+   ========================================== */
+[data-theme="navy"] body,
+[data-theme="navy"] .bg-\[\#0B0B0C\],
+[data-theme="navy"] .bg-\[\#0B0B0C\]\/95 {
+  background-color: #F6F7F9 !important;
+  color: #162A45;
+}
+
+[data-theme="navy"] .bg-\[\#141416\],
+[data-theme="navy"] .bg-\[\#111113\],
+[data-theme="navy"] .bg-\[\#12110F\],
+[data-theme="navy"] .bg-\[\#151412\],
+[data-theme="navy"] .bg-\[\#161618\],
+[data-theme="navy"] .bg-\[\#18181B\],
+[data-theme="navy"] .bg-\[\#121214\] {
+  background-color: #FFFFFF !important;
+}
+
+[data-theme="navy"] .bg-\[\#0E0E10\],
+[data-theme="navy"] .bg-\[\#0E0D0B\],
+[data-theme="navy"] .bg-\[\#101012\] {
+  background-color: #EBF0F5 !important;
+}
+
+[data-theme="navy"] .bg-\[\#1B1710\],
+[data-theme="navy"] .bg-\[\#1E1A12\],
+[data-theme="navy"] .bg-\[\#1C1810\] {
+  background-color: #E3EAF2 !important;
+}
+
+[data-theme="navy"] .bg-gradient-to-br,
+[data-theme="navy"] .bg-gradient-to-r {
+  --tw-gradient-from: #F6F7F9;
+  --tw-gradient-via: #EEF2F7;
+  --tw-gradient-to: #E4EBF2;
+}
+
+[data-theme="navy"] .bg-gradient-to-r.from-\[\#D4AF37\],
+[data-theme="navy"] .bg-gradient-to-r.from-\[\#25D366\] {
+  --tw-gradient-from: initial;
+  --tw-gradient-via: initial;
+  --tw-gradient-to: initial;
+}
+
+[data-theme="navy"] .text-\[\#FAF8F5\],
+[data-theme="navy"] .text-\[\#EAE3D5\] {
+  color: #162A45 !important;
+}
+
+[data-theme="navy"] .text-\[\#C8BEA9\],
+[data-theme="navy"] .text-\[\#B9B0A0\] {
+  color: #4E6078 !important;
+}
+
+[data-theme="navy"] .text-\[\#8C8374\] {
+  color: #68798F !important;
+}
+
+[data-theme="navy"] .text-\[\#F6E299\],
+[data-theme="navy"] .text-\[\#D4AF37\],
+[data-theme="navy"] .text-\[\#C9A45C\] {
+  color: #A67C2E !important;
+}
+
+[data-theme="navy"] .bg-\[\#D4AF37\],
+[data-theme="navy"] .from-\[\#D4AF37\] {
+  background-color: #162A45 !important;
+}
+
+[data-theme="navy"] .bg-\[\#D4AF37\].text-\[\#0B0B0C\],
+[data-theme="navy"] .from-\[\#D4AF37\].text-\[\#0B0B0C\] {
+  color: #FFFFFF !important;
+}
+
+[data-theme="navy"] .border-white\/10,
+[data-theme="navy"] .border-white\/15,
+[data-theme="navy"] .border-white\/20 {
+  border-color: rgba(22, 42, 69, 0.12) !important;
+}
+
+[data-theme="navy"] .divide-white\/10 > :not(:last-child) {
+  border-color: rgba(22, 42, 69, 0.1) !important;
+}
+
+[data-theme="navy"] .hover\:bg-\[\#D4AF37\]:hover {
+  background-color: #162A45 !important;
+  color: #FFFFFF !important;
+}
+
+[data-theme="navy"] .hover\:text-\[\#D4AF37\]:hover,
+[data-theme="navy"] .hover\:text-\[\#F6E299\]:hover,
+[data-theme="navy"] .group:hover .group-hover\:text-\[\#D4AF37\] {
+  color: #A67C2E !important;
+}
+
+/* ==========================================
+   1. SOFT IVORY & CHAMPAGNE (DEFAULT - EYE-FRIENDLY)
+   ========================================== */
+[data-theme="white"] body,
+[data-theme="white"] .bg-\[\#0B0B0C\],
+[data-theme="white"] .bg-\[\#0B0B0C\]\/95 {
+  background-color: #FBF9F5 !important;
+  color: #2B2620;
+}
+
+[data-theme="white"] .bg-\[\#141416\],
+[data-theme="white"] .bg-\[\#111113\],
+[data-theme="white"] .bg-\[\#12110F\],
+[data-theme="white"] .bg-\[\#151412\],
+[data-theme="white"] .bg-\[\#161618\],
+[data-theme="white"] .bg-\[\#18181B\],
+[data-theme="white"] .bg-\[\#121214\] {
+  background-color: #FFFFFF !important;
+}
+
+[data-theme="white"] .bg-\[\#0E0E10\],
+[data-theme="white"] .bg-\[\#0E0D0B\],
+[data-theme="white"] .bg-\[\#101012\] {
+  background-color: #F3ECE1 !important;
+}
+
+[data-theme="white"] .bg-\[\#1B1710\],
+[data-theme="white"] .bg-\[\#1E1A12\],
+[data-theme="white"] .bg-\[\#1C1810\] {
+  background-color: #EFE5D4 !important;
+}
+
+[data-theme="white"] .bg-gradient-to-br,
+[data-theme="white"] .bg-gradient-to-r {
+  --tw-gradient-from: #FBF9F5;
+  --tw-gradient-via: #F5EFE6;
+  --tw-gradient-to: #EDE4D5;
+}
+
+[data-theme="white"] .bg-gradient-to-r.from-\[\#D4AF37\],
+[data-theme="white"] .bg-gradient-to-r.from-\[\#25D366\] {
+  --tw-gradient-from: initial;
+  --tw-gradient-via: initial;
+  --tw-gradient-to: initial;
+}
+
+[data-theme="white"] .text-\[\#FAF8F5\],
+[data-theme="white"] .text-\[\#EAE3D5\] {
+  color: #2B2620 !important;
+}
+
+[data-theme="white"] .text-\[\#C8BEA9\],
+[data-theme="white"] .text-\[\#B9B0A0\] {
+  color: #635A4F !important;
+}
+
+[data-theme="white"] .text-\[\#8C8374\] {
+  color: #7D7366 !important;
+}
+
+[data-theme="white"] .text-\[\#F6E299\],
+[data-theme="white"] .text-\[\#D4AF37\],
+[data-theme="white"] .text-\[\#C9A45C\] {
+  color: #9E7628 !important;
+}
+
+[data-theme="white"] .bg-\[\#D4AF37\],
+[data-theme="white"] .from-\[\#D4AF37\] {
+  background-color: #B88E3D !important;
+}
+
+[data-theme="white"] .bg-\[\#D4AF37\].text-\[\#0B0B0C\],
+[data-theme="white"] .from-\[\#D4AF37\].text-\[\#0B0B0C\] {
+  color: #FFFFFF !important;
+}
+
+[data-theme="white"] .border-white\/10,
+[data-theme="white"] .border-white\/15,
+[data-theme="white"] .border-white\/20 {
+  border-color: rgba(43, 38, 32, 0.12) !important;
+}
+
+[data-theme="white"] .divide-white\/10 > :not(:last-child) {
+  border-color: rgba(43, 38, 32, 0.1) !important;
+}
+
+/* ==========================================
+   2. WARM SAND & LINEN BEIGE THEME
+   ========================================== */
+[data-theme="beige"] body,
+[data-theme="beige"] .bg-\[\#0B0B0C\],
+[data-theme="beige"] .bg-\[\#0B0B0C\]\/95 {
+  background-color: #F2EADF !important;
+  color: #2E2821;
+}
+
+[data-theme="beige"] .bg-\[\#141416\],
+[data-theme="beige"] .bg-\[\#111113\],
+[data-theme="beige"] .bg-\[\#12110F\],
+[data-theme="beige"] .bg-\[\#151412\],
+[data-theme="beige"] .bg-\[\#161618\],
+[data-theme="beige"] .bg-\[\#18181B\],
+[data-theme="beige"] .bg-\[\#121214\] {
+  background-color: #FAF6EF !important;
+}
+
+[data-theme="beige"] .bg-\[\#0E0E10\],
+[data-theme="beige"] .bg-\[\#0E0D0B\],
+[data-theme="beige"] .bg-\[\#101012\] {
+  background-color: #E8DEC9 !important;
+}
+
+[data-theme="beige"] .bg-\[\#1B1710\],
+[data-theme="beige"] .bg-\[\#1E1A12\],
+[data-theme="beige"] .bg-\[\#1C1810\] {
+  background-color: #E2D5BE !important;
+}
+
+[data-theme="beige"] .bg-gradient-to-br,
+[data-theme="beige"] .bg-gradient-to-r {
+  --tw-gradient-from: #F5EFE4;
+  --tw-gradient-via: #EDE3D2;
+  --tw-gradient-to: #E3D6C0;
+}
+
+[data-theme="beige"] .bg-gradient-to-r.from-\[\#D4AF37\],
+[data-theme="beige"] .bg-gradient-to-r.from-\[\#25D366\] {
+  --tw-gradient-from: initial;
+  --tw-gradient-via: initial;
+  --tw-gradient-to: initial;
+}
+
+[data-theme="beige"] .text-\[\#FAF8F5\],
+[data-theme="beige"] .text-\[\#EAE3D5\] {
+  color: #2E2821 !important;
+}
+
+[data-theme="beige"] .text-\[\#C8BEA9\],
+[data-theme="beige"] .text-\[\#B9B0A0\] {
+  color: #5C5245 !important;
+}
+
+[data-theme="beige"] .text-\[\#8C8374\] {
+  color: #75695A !important;
+}
+
+[data-theme="beige"] .text-\[\#F6E299\],
+[data-theme="beige"] .text-\[\#D4AF37\],
+[data-theme="beige"] .text-\[\#C9A45C\] {
+  color: #8E671D !important;
+}
+
+[data-theme="beige"] .bg-\[\#D4AF37\].text-\[\#0B0B0C\],
+[data-theme="beige"] .from-\[\#D4AF37\].text-\[\#0B0B0C\] {
+  color: #FAF6EF !important;
+}
+
+[data-theme="beige"] .border-white\/10,
+[data-theme="beige"] .border-white\/15,
+[data-theme="beige"] .border-white\/20 {
+  border-color: rgba(46, 40, 33, 0.14) !important;
+}
+
+[data-theme="beige"] .divide-white\/10 > :not(:last-child) {
+  border-color: rgba(46, 40, 33, 0.12) !important;
+}
+
+/* ==========================================
+   3. SOFT CHARCOAL VELVET THEME (LOW GLARE DARK)
+   ========================================== */
+[data-theme="black"] body,
+[data-theme="black"] .bg-\[\#0B0B0C\],
+[data-theme="black"] .bg-\[\#0B0B0C\]\/95 {
+  background-color: #1B1A18 !important;
+  color: #ECE6DC;
+}
+
+[data-theme="black"] .bg-\[\#141416\],
+[data-theme="black"] .bg-\[\#111113\],
+[data-theme="black"] .bg-\[\#12110F\],
+[data-theme="black"] .bg-\[\#151412\],
+[data-theme="black"] .bg-\[\#161618\],
+[data-theme="black"] .bg-\[\#18181B\],
+[data-theme="black"] .bg-\[\#121214\] {
+  background-color: #242220 !important;
+}
+
+[data-theme="black"] .text-\[\#F6E299\] {
+  color: #D9BD75 !important;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #EFE9DF;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C5B8A3;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9E7628;
+}
+
+@keyframes vfSlowSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes vfSparkleFloat {
+  0%, 100% {
+    transform: translateY(0px) scale(0.75);
+    opacity: 0.2;
+  }
+  50% {
+    transform: translateY(-12px) scale(1.1);
+    opacity: 0.6;
+  }
+}
+
+.vf-slow-spin {
+  animation: vfSlowSpin 28s linear infinite;
+}
+
+.vf-sparkle {
+  animation: vfSparkleFloat 4s ease-in-out infinite;
+}
+
+@keyframes vfSquareOrbit {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes vfSquareAltOrbit {
+  from { transform: rotate(45deg); }
+  to { transform: rotate(-315deg); }
+}
+
+.vf-square-orbit {
+  transform-origin: 50px 50px;
+  animation: vfSquareOrbit 14s linear infinite;
+}
+
+.vf-square-alt-orbit {
+  transform-origin: 50px 50px;
+  animation: vfSquareAltOrbit 18s linear infinite;
+}
+
+@keyframes vfWordCyan {
+  0%, 36%, 100% {
+    color: #94A3B8;
+    text-shadow: none;
+    transform: translateY(0px) scale(1);
+  }
+  12%, 24% {
+    color: #22D3EE;
+    text-shadow: 0 0 12px rgba(34, 211, 238, 0.78);
+    transform: translateY(-1px) scale(1.1);
+  }
+}
+
+@keyframes vfWordGold {
+  0%, 36%, 100% {
+    color: #94A3B8;
+    text-shadow: none;
+    transform: translateY(0px) scale(1);
+  }
+  12%, 24% {
+    color: #F6E299;
+    text-shadow: 0 0 12px rgba(212, 175, 55, 0.85);
+    transform: translateY(-1px) scale(1.1);
+  }
+}
+
+@keyframes vfWordRoyal {
+  0%, 36%, 100% {
+    color: #94A3B8;
+    text-shadow: none;
+    transform: translateY(0px) scale(1);
+  }
+  12%, 24% {
+    color: #FB7185;
+    text-shadow: 0 0 12px rgba(251, 113, 133, 0.78);
+    transform: translateY(-1px) scale(1.1);
+  }
+}
+
+.vf-word-1 {
+  display: inline-block;
+  animation: vfWordCyan 4.5s ease-in-out infinite 0s;
+}
+.vf-word-2 {
+  display: inline-block;
+  animation: vfWordGold 4.5s ease-in-out infinite 1.5s;
+}
+.vf-word-3 {
+  display: inline-block;
+  animation: vfWordRoyal 4.5s ease-in-out infinite 3s;
+}

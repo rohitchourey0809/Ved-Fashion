@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VED FASHION — Interactive 3D Antique Logo (3 Color Editions)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      background: radial-gradient(circle at 50% 35%, #231e16 0%, #0b0b0c 72%);
+      color: #faf8f5;
+      font-family: Georgia, 'Times New Roman', serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      transition: background 0.35s ease;
+    }
+    body.theme-white {
+      background: radial-gradient(circle at 50% 35%, #ffffff 0%, #ebe6dc 78%);
+      color: #181715;
+    }
+    body.theme-beige {
+      background: radial-gradient(circle at 50% 35%, #f3ecdf 0%, #d9cbb3 78%);
+      color: #1c1915;
+    }
+    .header { text-align: center; margin-bottom: 18px; }
+    .header h1 { font-size: 24px; letter-spacing: 5px; color: #c9a45c; margin-bottom: 6px; }
+    .header p { font-family: system-ui, sans-serif; font-size: 13px; opacity: 0.78; }
+    .theme-bar { display: flex; gap: 10px; margin-bottom: 22px; flex-wrap: wrap; justify-content: center; }
+    .theme-btn {
+      padding: 8px 16px; border-radius: 999px; border: 1px solid #c9a45c;
+      background: rgba(201,164,92,0.14); color: inherit; cursor: pointer;
+      font-family: system-ui, sans-serif; font-size: 12px; font-weight: 700;
+    }
+    .theme-btn.active { background: #c9a45c; color: #0b0b0c; }
+    .stage { perspective: 1200px; width: 360px; height: 360px; display: flex; align-items: center; justify-content: center; cursor: grab; user-select: none; }
+    .coin { width: 330px; height: 330px; position: relative; transform-style: preserve-3d; transition: transform 0.08s ease-out; }
+    .face {
+      position: absolute; inset: 0; border-radius: 28px; backface-visibility: hidden;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      background: linear-gradient(145deg, #1b1915, #09090a);
+      border: 3px solid #c9a45c;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.55), inset 0 0 40px rgba(212, 175, 55, 0.16);
+    }
+    body.theme-white .face {
+      background: linear-gradient(145deg, #ffffff, #f4efe6);
+      border-color: #c59b27;
+      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15), inset 0 0 30px rgba(197, 155, 39, 0.12);
+    }
+    body.theme-beige .face {
+      background: linear-gradient(145deg, #f3ecdf, #dfd2bc);
+      border-color: #9b721e;
+      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.22), inset 0 0 30px rgba(155, 114, 30, 0.15);
+    }
+    .face-back { transform: rotateY(180deg); padding: 28px; text-align: center; }
+    .layer-depth-1 { transform: translateZ(14px); }
+    .layer-depth-2 { transform: translateZ(26px); }
+    .layer-depth-3 { transform: translateZ(38px); }
+    .crest-ring {
+      width: 180px; height: 180px; border-radius: 50%; border: 3px solid #d4af37;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 0 24px rgba(212, 175, 55, 0.25);
+    }
+    .monogram {
+      font-size: 82px; font-weight: 700; letter-spacing: -6px;
+      background: linear-gradient(135deg, #f8e59d 0%, #c9a45c 50%, #7d5918 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .brand-title { margin-top: 20px; font-size: 26px; letter-spacing: 6px; font-weight: 700; color: #d4af37; }
+    body.theme-white .brand-title, body.theme-beige .brand-title { color: #1c1915; }
+    .brand-sub { margin-top: 6px; font-size: 10px; letter-spacing: 4px; opacity: 0.78; }
+    .controls { margin-top: 24px; display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+    button.ctrl {
+      background: linear-gradient(135deg, #d4af37, #a57d24); color: #0b0b0c;
+      border: none; padding: 10px 18px; border-radius: 999px; font-weight: 700; font-size: 13px; cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>VED FASHION — 3D BRAND CREST</h1>
+    <p>Switch between Black &amp; Gold, White &amp; Gold, and Beige &amp; Gold • Drag to rotate in 3D</p>
+  </div>
+
+  <div class="theme-bar">
+    <button class="theme-btn active" onclick="setTheme('black', this)">Obsidian Black &amp; Gold</button>
+    <button class="theme-btn" onclick="setTheme('white', this)">Ivory White &amp; Gold</button>
+    <button class="theme-btn" onclick="setTheme('beige', this)">Royal Beige &amp; Gold</button>
+  </div>
+
+  <div class="stage" id="stage">
+    <div class="coin" id="coin">
+      <div class="face">
+        <div class="crest-ring layer-depth-2">
+          <div class="monogram layer-depth-3">VF</div>
+        </div>
+        <div class="brand-title layer-depth-2">VED FASHION</div>
+        <div class="brand-sub layer-depth-1">HERITAGE INDIAN COUTURE</div>
+      </div>
+      <div class="face face-back">
+        <div class="brand-title" style="margin-top:0">VED FASHION</div>
+        <p style="margin-top:14px; font-size:13px; line-height:1.7; opacity:0.85;">
+          3D Extruded Antique Gold Crest<br/>
+          Available in Black, Ivory White &amp; Royal Beige<br/>
+          for 3D Acrylic / Brass Shop Letters
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button class="ctrl" onclick="toggleSpin()">Toggle Auto-Rotate</button>
+    <button class="ctrl" onclick="resetAngle()">Reset Front View</button>
+    <button class="ctrl" onclick="flipCard()">Flip Back</button>
+  </div>
+
+  <script>
+    const coin = document.getElementById('coin');
+    const stage = document.getElementById('stage');
+    let rx = -8, ry = 14, dragging = false, startX = 0, startY = 0, autoSpin = true;
+
+    function setTheme(theme, btn) {
+      document.body.classList.remove('theme-white', 'theme-beige');
+      if (theme === 'white') document.body.classList.add('theme-white');
+      if (theme === 'beige') document.body.classList.add('theme-beige');
+      document.querySelectorAll('.theme-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    }
+
+    function applyTransform() { coin.style.transform = `rotateX(${rx}deg) rotateY(${ry}deg)`; }
+    function animate() {
+      if (autoSpin && !dragging) { ry += 0.35; applyTransform(); }
+      requestAnimationFrame(animate);
+    }
+    animate();
+
+    stage.addEventListener('pointerdown', (e) => { dragging = true; startX = e.clientX; startY = e.clientY; });
+    window.addEventListener('pointermove', (e) => {
+      if (!dragging) return;
+      ry += (e.clientX - startX) * 0.45;
+      rx -= (e.clientY - startY) * 0.45;
+      rx = Math.max(-45, Math.min(45, rx));
+      startX = e.clientX; startY = e.clientY;
+      applyTransform();
+    });
+    window.addEventListener('pointerup', () => { dragging = false; });
+
+    function toggleSpin() { autoSpin = !autoSpin; }
+    function resetAngle() { autoSpin = false; rx = 0; ry = 0; applyTransform(); }
+    function flipCard() { autoSpin = false; rx = 0; ry = (Math.abs(ry % 360) < 90) ? 180 : 0; applyTransform(); }
+  </script>
+</body>
+</html>

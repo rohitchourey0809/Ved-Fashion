@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="antiqueGoldW" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E5C158"/>
+      <stop offset="40%" stop-color="#C59B27"/>
+      <stop offset="75%" stop-color="#9A7216"/>
+      <stop offset="100%" stop-color="#D4AF37"/>
+    </linearGradient>
+    <linearGradient id="pearlWhite" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F6F3EC"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="600" rx="28" fill="url(#pearlWhite)"/>
+  <rect x="24" y="24" width="552" height="552" rx="20" fill="none" stroke="url(#antiqueGoldW)" stroke-width="2.5" opacity="0.85"/>
+  <rect x="34" y="34" width="532" height="532" rx="14" fill="none" stroke="url(#antiqueGoldW)" stroke-width="1" opacity="0.5"/>
+
+  <g stroke="url(#antiqueGoldW)" fill="none" stroke-width="1.8" opacity="0.85">
+    <path d="M48 88 C48 58 58 48 88 48 M58 74 C58 60 60 58 74 58"/>
+    <path d="M552 88 C552 58 542 48 512 48 M542 74 C542 60 540 58 526 58"/>
+    <path d="M48 512 C48 542 58 552 88 552 M58 526 C58 540 60 542 74 542"/>
+    <path d="M552 512 C552 542 542 552 512 552 M542 526 C542 540 540 542 526 542"/>
+  </g>
+
+  <g transform="translate(300, 128)" fill="url(#antiqueGoldW)">
+    <path d="M0 -42 C8 -22 14 -10 0 8 C-14 -10 -8 -22 0 -42 Z"/>
+    <path d="M-28 -26 C-16 -18 -8 -6 -6 10 C-22 2 -28 -10 -28 -26 Z" opacity="0.9"/>
+    <path d="M28 -26 C16 -18 8 -6 6 10 C22 2 28 -10 28 -26 Z" opacity="0.9"/>
+    <circle cx="0" cy="-50" r="4"/>
+    <rect x="-42" y="14" width="84" height="2.5" rx="1.2"/>
+  </g>
+
+  <g transform="translate(300, 278)">
+    <circle cx="0" cy="0" r="118" fill="none" stroke="url(#antiqueGoldW)" stroke-width="3.5"/>
+    <circle cx="0" cy="0" r="106" fill="none" stroke="url(#antiqueGoldW)" stroke-width="1.2" stroke-dasharray="4 6"/>
+    <path d="M-58 -48 L-14 54 L30 -48" fill="none" stroke="url(#antiqueGoldW)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12 -48 L12 54 M12 -48 L62 -48 M12 -2 L50 -2" fill="none" stroke="#181715" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12 -48 L12 54 M12 -48 L62 -48 M12 -2 L50 -2" fill="none" stroke="url(#antiqueGoldW)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <text x="300" y="458" text-anchor="middle" fill="#181715" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="700" letter-spacing="10">VED FASHION</text>
+  <line x1="145" y1="478" x2="455" y2="478" stroke="url(#antiqueGoldW)" stroke-width="1.4"/>
+  <text x="300" y="508" text-anchor="middle" fill="#8E681B" font-family="Georgia, 'Times New Roman', serif" font-size="14" letter-spacing="6">HERITAGE INDIAN COUTURE</text>
+</svg>

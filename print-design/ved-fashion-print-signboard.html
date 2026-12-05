@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VED FASHION — Print-Ready Shop Signboard (3 Color Editions)</title>
+  <style>
+    @page { size: A3 landscape; margin: 8mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #141414; color: #faf8f5; font-family: Georgia, 'Times New Roman', serif;
+      padding: 24px; display: flex; flex-direction: column; align-items: center; gap: 18px;
+    }
+    .toolbar { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; font-family: system-ui, sans-serif; }
+    .toolbar button {
+      background: #222; color: #faf8f5; border: 1px solid #d4af37;
+      padding: 10px 18px; border-radius: 8px; font-weight: 700; font-size: 13px; cursor: pointer;
+    }
+    .toolbar button.primary { background: linear-gradient(135deg, #d4af37, #a77e25); color: #0b0b0c; border: none; }
+    .toolbar button.active { background: #d4af37; color: #0b0b0c; }
+    .signboard {
+      width: 100%; max-width: 1200px; aspect-ratio: 16 / 9;
+      background: radial-gradient(circle at 50% 45%, #1d1a15 0%, #09090a 78%);
+      border: 6px solid #d4af37; outline: 2px solid #8a641b; outline-offset: -18px;
+      position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: 48px; text-align: center; box-shadow: 0 30px 70px rgba(0, 0, 0, 0.7);
+    }
+    .signboard.white {
+      background: radial-gradient(circle at 50% 45%, #ffffff 0%, #f4efe6 82%);
+      color: #181715; border-color: #c59b27; outline-color: #c59b27;
+    }
+    .signboard.beige {
+      background: radial-gradient(circle at 50% 45%, #f3ecdf 0%, #ded0b8 82%);
+      color: #1c1915; border-color: #9b721e; outline-color: #1c1915;
+    }
+    .corner { position: absolute; width: 44px; height: 44px; border: 2px solid #d4af37; opacity: 0.8; }
+    .tl { top: 26px; left: 26px; border-right: none; border-bottom: none; }
+    .tr { top: 26px; right: 26px; border-left: none; border-bottom: none; }
+    .bl { bottom: 26px; left: 26px; border-right: none; border-top: none; }
+    .br { bottom: 26px; right: 26px; border-left: none; border-top: none; }
+    .crest-badge {
+      width: 130px; height: 130px; border-radius: 50%; border: 3px solid #d4af37;
+      display: flex; align-items: center; justify-content: center; font-size: 56px; font-weight: 700;
+      color: #e9ca6d; letter-spacing: -4px; margin-bottom: 22px;
+    }
+    .white .crest-badge, .beige .crest-badge { color: #9b721e; border-color: #9b721e; }
+    .title { font-size: clamp(44px, 6vw, 84px); letter-spacing: 14px; font-weight: 700; color: #e6c66a; }
+    .white .title, .beige .title { color: #1c1915; }
+    .divider { width: 420px; max-width: 70%; height: 2px; background: linear-gradient(90deg, transparent, #d4af37, transparent); margin: 18px auto; }
+    .subtitle { font-size: clamp(14px, 1.8vw, 22px); letter-spacing: 7px; text-transform: uppercase; }
+    .categories { margin-top: 22px; font-family: system-ui, sans-serif; font-size: clamp(12px, 1.2vw, 15px); letter-spacing: 3px; color: #c9a45c; text-transform: uppercase; }
+    .white .categories, .beige .categories { color: #8c6419; font-weight: 700; }
+    .footer-strip {
+      position: absolute; bottom: 28px; left: 48px; right: 48px; display: flex; justify-content: space-between;
+      font-family: system-ui, sans-serif; font-size: 13px; opacity: 0.78; letter-spacing: 1.5px;
+    }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .toolbar { display: none; }
+      .signboard { max-width: none; width: 100%; height: 100vh; box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <button class="active" onclick="setBoard('black', this)">Black &amp; Gold</button>
+    <button onclick="setBoard('white', this)">White &amp; Gold</button>
+    <button onclick="setBoard('beige', this)">Beige &amp; Gold</button>
+    <button class="primary" onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <div class="signboard" id="board">
+    <div class="corner tl"></div><div class="corner tr"></div>
+    <div class="corner bl"></div><div class="corner br"></div>
+    <div class="crest-badge">VF</div>
+    <div class="title">VED FASHION</div>
+    <div class="divider"></div>
+    <div class="subtitle">Heritage Indian Couture &amp; Designer Boutique</div>
+    <div class="categories">Bridal • Ethnic • Sherwani • Festive • Men &amp; Women</div>
+    <div class="footer-strip">
+      <span>BOUTIQUE SHOWROOM</span>
+      <span>EST. 2026 • CUSTOM TAILORING &amp; READY-TO-WEAR</span>
+    </div>
+  </div>
+
+  <script>
+    function setBoard(theme, btn) {
+      const board = document.getElementById('board');
+      board.classList.remove('white', 'beige');
+      if (theme === 'white') board.classList.add('white');
+      if (theme === 'beige') board.classList.add('beige');
+      document.querySelectorAll('.toolbar button:not(.primary)').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    }
+  </script>
+</body>
+</html>
